@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6c12cb63d127bb98374a0ddac297ba02 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6c12cb63d127bb98374a0ddac297ba02" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6c12cb63d127bb98374a0ddac297ba02 = L.map(
+                "map_6c12cb63d127bb98374a0ddac297ba02",
+                {
+                    center: [23.7, 121.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 7,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_dee67882610e11393e89e36e4a25ee57 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_dee67882610e11393e89e36e4a25ee57.addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+            var circle_marker_81d1f9e1be81cc4e49c1dcdca826ab45 = L.circleMarker(
+                [24.9157, 121.6739],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.982, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_f730c7c632a62bdc347e55d51655635d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d51d77a4aded1c713fc445e8d0473563 = $(`<div id="html_d51d77a4aded1c713fc445e8d0473563" style="width: 100.0%; height: 100.0%;"><b>新北市</b><br>遊蕩犬估計數: 9982<br>每百人遊蕩犬數: 0.25</div>`)[0];
+                popup_f730c7c632a62bdc347e55d51655635d.setContent(html_d51d77a4aded1c713fc445e8d0473563);
+            
+        
+
+        circle_marker_81d1f9e1be81cc4e49c1dcdca826ab45.bindPopup(popup_f730c7c632a62bdc347e55d51655635d)
+        ;
+
+        
+    
+    
+            var circle_marker_6569a36322bd60d73bbfc479bc8e4948 = L.circleMarker(
+                [25.033, 121.5654],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.9079999999999995, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_5211998e6451d5c438a17cf0417b9345 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08d9e9819b6eb957cc5baa1ceeda9183 = $(`<div id="html_08d9e9819b6eb957cc5baa1ceeda9183" style="width: 100.0%; height: 100.0%;"><b>臺北市</b><br>遊蕩犬估計數: 1908<br>每百人遊蕩犬數: 0.08</div>`)[0];
+                popup_5211998e6451d5c438a17cf0417b9345.setContent(html_08d9e9819b6eb957cc5baa1ceeda9183);
+            
+        
+
+        circle_marker_6569a36322bd60d73bbfc479bc8e4948.bindPopup(popup_5211998e6451d5c438a17cf0417b9345)
+        ;
+
+        
+    
+    
+            var circle_marker_70dd60365b73a9a1aa32fd0db63ddedb = L.circleMarker(
+                [24.2332, 120.9417],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.542, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_bbcdf875f78625ebcbcbc70bb7a3c8f2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8a8c47b2c85e6b581c3e80e548aeee6a = $(`<div id="html_8a8c47b2c85e6b581c3e80e548aeee6a" style="width: 100.0%; height: 100.0%;"><b>臺中市</b><br>遊蕩犬估計數: 8542<br>每百人遊蕩犬數: 0.3</div>`)[0];
+                popup_bbcdf875f78625ebcbcbc70bb7a3c8f2.setContent(html_8a8c47b2c85e6b581c3e80e548aeee6a);
+            
+        
+
+        circle_marker_70dd60365b73a9a1aa32fd0db63ddedb.bindPopup(popup_bbcdf875f78625ebcbcbc70bb7a3c8f2)
+        ;
+
+        
+    
+    
+            var circle_marker_7e23047c4b39670e9d223557c6a19952 = L.circleMarker(
+                [23.1417, 120.2513],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 24.99, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_6cce0e33e4f2714b4f1ca2162dd73a7b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8117782c90c4d203ca4cd66da20d9a29 = $(`<div id="html_8117782c90c4d203ca4cd66da20d9a29" style="width: 100.0%; height: 100.0%;"><b>臺南市</b><br>遊蕩犬估計數: 19990<br>每百人遊蕩犬數: 1.07</div>`)[0];
+                popup_6cce0e33e4f2714b4f1ca2162dd73a7b.setContent(html_8117782c90c4d203ca4cd66da20d9a29);
+            
+        
+
+        circle_marker_7e23047c4b39670e9d223557c6a19952.bindPopup(popup_6cce0e33e4f2714b4f1ca2162dd73a7b)
+        ;
+
+        
+    
+    
+            var circle_marker_2b1900a7667c8abe5da9d9da38d9f512 = L.circleMarker(
+                [22.9967, 120.4717],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.2, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_35984858d2bb929a1570ec7d328a2eee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_74520c15909e74a984bb2dd57de75a74 = $(`<div id="html_74520c15909e74a984bb2dd57de75a74" style="width: 100.0%; height: 100.0%;"><b>高雄市</b><br>遊蕩犬估計數: 10200<br>每百人遊蕩犬數: 0.37</div>`)[0];
+                popup_35984858d2bb929a1570ec7d328a2eee.setContent(html_74520c15909e74a984bb2dd57de75a74);
+            
+        
+
+        circle_marker_2b1900a7667c8abe5da9d9da38d9f512.bindPopup(popup_35984858d2bb929a1570ec7d328a2eee)
+        ;
+
+        
+    
+    
+            var circle_marker_efa4975593ee1c193950e803f5b0f46f = L.circleMarker(
+                [24.8403, 121.2183],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.893, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_109d4bf12b61633eec6ea110734b3235 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_73d3ce9b3e2c6423ee0b0d36ab03ae8a = $(`<div id="html_73d3ce9b3e2c6423ee0b0d36ab03ae8a" style="width: 100.0%; height: 100.0%;"><b>桃園市</b><br>遊蕩犬估計數: 7893<br>每百人遊蕩犬數: 0.34</div>`)[0];
+                popup_109d4bf12b61633eec6ea110734b3235.setContent(html_73d3ce9b3e2c6423ee0b0d36ab03ae8a);
+            
+        
+
+        circle_marker_efa4975593ee1c193950e803f5b0f46f.bindPopup(popup_109d4bf12b61633eec6ea110734b3235)
+        ;
+
+        
+    
+    
+            var circle_marker_049c9cf2333a244ec2d71c00d2503d6f = L.circleMarker(
+                [24.6062, 121.6026],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.63, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_9a97d1e987402e5144e468e8e1931853 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1329ad965ed14cdfece58f3662d5afac = $(`<div id="html_1329ad965ed14cdfece58f3662d5afac" style="width: 100.0%; height: 100.0%;"><b>宜蘭縣</b><br>遊蕩犬估計數: 1630<br>每百人遊蕩犬數: 0.36</div>`)[0];
+                popup_9a97d1e987402e5144e468e8e1931853.setContent(html_1329ad965ed14cdfece58f3662d5afac);
+            
+        
+
+        circle_marker_049c9cf2333a244ec2d71c00d2503d6f.bindPopup(popup_9a97d1e987402e5144e468e8e1931853)
+        ;
+
+        
+    
+    
+            var circle_marker_38b9489b3248646929a22943b19a6112 = L.circleMarker(
+                [24.7032, 121.1252],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.396, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_64e73ccb8cedbe1e5ec072d1fc1cbaa7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_680ea527643e78447b22f3bfdfada322 = $(`<div id="html_680ea527643e78447b22f3bfdfada322" style="width: 100.0%; height: 100.0%;"><b>新竹縣</b><br>遊蕩犬估計數: 2396<br>每百人遊蕩犬數: 0.41</div>`)[0];
+                popup_64e73ccb8cedbe1e5ec072d1fc1cbaa7.setContent(html_680ea527643e78447b22f3bfdfada322);
+            
+        
+
+        circle_marker_38b9489b3248646929a22943b19a6112.bindPopup(popup_64e73ccb8cedbe1e5ec072d1fc1cbaa7)
+        ;
+
+        
+    
+    
+            var circle_marker_c784caeadc43e3b9676b2e0fa715b913 = L.circleMarker(
+                [24.4892, 120.9417],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.402999999999999, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_8563afd528d9a0609cb97b58973458fe = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_078f3d33a67aa00338db5c7efbe6298f = $(`<div id="html_078f3d33a67aa00338db5c7efbe6298f" style="width: 100.0%; height: 100.0%;"><b>苗栗縣</b><br>遊蕩犬估計數: 7403<br>每百人遊蕩犬數: 1.38</div>`)[0];
+                popup_8563afd528d9a0609cb97b58973458fe.setContent(html_078f3d33a67aa00338db5c7efbe6298f);
+            
+        
+
+        circle_marker_c784caeadc43e3b9676b2e0fa715b913.bindPopup(popup_8563afd528d9a0609cb97b58973458fe)
+        ;
+
+        
+    
+    
+            var circle_marker_aa9012672627a5696bd58205f2002795 = L.circleMarker(
+                [23.9511, 120.4818],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.313, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_093952d7a4b88a01c10b78146e073409 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d96b6ffba868ce47e70b67488b2bb462 = $(`<div id="html_d96b6ffba868ce47e70b67488b2bb462" style="width: 100.0%; height: 100.0%;"><b>彰化縣</b><br>遊蕩犬估計數: 9313<br>每百人遊蕩犬數: 0.75</div>`)[0];
+                popup_093952d7a4b88a01c10b78146e073409.setContent(html_d96b6ffba868ce47e70b67488b2bb462);
+            
+        
+
+        circle_marker_aa9012672627a5696bd58205f2002795.bindPopup(popup_093952d7a4b88a01c10b78146e073409)
+        ;
+
+        
+    
+    
+            var circle_marker_4558ed1020fece98b28d4b1c9e4ac211 = L.circleMarker(
+                [23.8387, 120.9876],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 14.644, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_8a65405c78d54e158e77c60c7564d793 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cbdd9254f4c3e469843392229a7b7ed6 = $(`<div id="html_cbdd9254f4c3e469843392229a7b7ed6" style="width: 100.0%; height: 100.0%;"><b>南投縣</b><br>遊蕩犬估計數: 9644<br>每百人遊蕩犬數: 2.02</div>`)[0];
+                popup_8a65405c78d54e158e77c60c7564d793.setContent(html_cbdd9254f4c3e469843392229a7b7ed6);
+            
+        
+
+        circle_marker_4558ed1020fece98b28d4b1c9e4ac211.bindPopup(popup_8a65405c78d54e158e77c60c7564d793)
+        ;
+
+        
+    
+    
+            var circle_marker_4d3186c9b645b50464531b1cd2251146 = L.circleMarker(
+                [23.6859, 120.3804],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.934000000000001, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_bd25ab6ac811766c4f2465d7c48fb967 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e919700f38c2b26694429e7d22a14891 = $(`<div id="html_e919700f38c2b26694429e7d22a14891" style="width: 100.0%; height: 100.0%;"><b>雲林縣</b><br>遊蕩犬估計數: 4934<br>每百人遊蕩犬數: 0.75</div>`)[0];
+                popup_bd25ab6ac811766c4f2465d7c48fb967.setContent(html_e919700f38c2b26694429e7d22a14891);
+            
+        
+
+        circle_marker_4d3186c9b645b50464531b1cd2251146.bindPopup(popup_bd25ab6ac811766c4f2465d7c48fb967)
+        ;
+
+        
+    
+    
+            var circle_marker_de6b92bcb513233cea9f2aa6f3d6df88 = L.circleMarker(
+                [23.4519, 120.559],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 21.944, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_acc89d338b791b5262c360bfb2d84ddd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3938d3fe3de767005b077f796389802f = $(`<div id="html_3938d3fe3de767005b077f796389802f" style="width: 100.0%; height: 100.0%;"><b>嘉義縣</b><br>遊蕩犬估計數: 16944<br>每百人遊蕩犬數: 3.5</div>`)[0];
+                popup_acc89d338b791b5262c360bfb2d84ddd.setContent(html_3938d3fe3de767005b077f796389802f);
+            
+        
+
+        circle_marker_de6b92bcb513233cea9f2aa6f3d6df88.bindPopup(popup_acc89d338b791b5262c360bfb2d84ddd)
+        ;
+
+        
+    
+    
+            var circle_marker_ce1cf990b75c14836827b45ce4d8fcb4 = L.circleMarker(
+                [22.5515, 120.5488],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 15.024, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_88f08ad0fd059eeae683b7e732322377 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2d505e7d17721f96205c789060551a0 = $(`<div id="html_a2d505e7d17721f96205c789060551a0" style="width: 100.0%; height: 100.0%;"><b>屏東縣</b><br>遊蕩犬估計數: 10024<br>每百人遊蕩犬數: 1.26</div>`)[0];
+                popup_88f08ad0fd059eeae683b7e732322377.setContent(html_a2d505e7d17721f96205c789060551a0);
+            
+        
+
+        circle_marker_ce1cf990b75c14836827b45ce4d8fcb4.bindPopup(popup_88f08ad0fd059eeae683b7e732322377)
+        ;
+
+        
+    
+    
+            var circle_marker_c54ddeefc397b01e3b28d245da6c8dca = L.circleMarker(
+                [22.756, 121.1444],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 13.551, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_de02588e5946db8db046a7b1c795cae7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_50134ee9d3539a36c6631a6489205e76 = $(`<div id="html_50134ee9d3539a36c6631a6489205e76" style="width: 100.0%; height: 100.0%;"><b>臺東縣</b><br>遊蕩犬估計數: 8551<br>每百人遊蕩犬數: 4.04</div>`)[0];
+                popup_de02588e5946db8db046a7b1c795cae7.setContent(html_50134ee9d3539a36c6631a6489205e76);
+            
+        
+
+        circle_marker_c54ddeefc397b01e3b28d245da6c8dca.bindPopup(popup_de02588e5946db8db046a7b1c795cae7)
+        ;
+
+        
+    
+    
+            var circle_marker_d006c8895c56e62e6d9b1cdce62cd6ae = L.circleMarker(
+                [23.7879, 121.3935],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 11.983, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_17fb2275feb3b11fb99a0469bbb0bbcc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_340d57342431ce852dbe09e3620af549 = $(`<div id="html_340d57342431ce852dbe09e3620af549" style="width: 100.0%; height: 100.0%;"><b>花蓮縣</b><br>遊蕩犬估計數: 6983<br>每百人遊蕩犬數: 2.2</div>`)[0];
+                popup_17fb2275feb3b11fb99a0469bbb0bbcc.setContent(html_340d57342431ce852dbe09e3620af549);
+            
+        
+
+        circle_marker_d006c8895c56e62e6d9b1cdce62cd6ae.bindPopup(popup_17fb2275feb3b11fb99a0469bbb0bbcc)
+        ;
+
+        
+    
+    
+            var circle_marker_3aea8155ad57368198023b1d48ab5e1b = L.circleMarker(
+                [23.5711, 119.5793],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.52, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_23e9eb7f3792401a8d343e52dcb3b8b8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7066d3f13f45330b6c36e4fb3af7b6a0 = $(`<div id="html_7066d3f13f45330b6c36e4fb3af7b6a0" style="width: 100.0%; height: 100.0%;"><b>澎湖縣</b><br>遊蕩犬估計數: 520<br>每百人遊蕩犬數: 0.48</div>`)[0];
+                popup_23e9eb7f3792401a8d343e52dcb3b8b8.setContent(html_7066d3f13f45330b6c36e4fb3af7b6a0);
+            
+        
+
+        circle_marker_3aea8155ad57368198023b1d48ab5e1b.bindPopup(popup_23e9eb7f3792401a8d343e52dcb3b8b8)
+        ;
+
+        
+    
+    
+            var circle_marker_18ebe5e0986a7a0c90fce73c9c7355db = L.circleMarker(
+                [25.1283, 121.7419],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.112, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_97a4f4080e19757a09fbbebc5306721e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4b0831e7ccdb33f0adbb2c12f5b18940 = $(`<div id="html_4b0831e7ccdb33f0adbb2c12f5b18940" style="width: 100.0%; height: 100.0%;"><b>基隆市</b><br>遊蕩犬估計數: 3112<br>每百人遊蕩犬數: 0.86</div>`)[0];
+                popup_97a4f4080e19757a09fbbebc5306721e.setContent(html_4b0831e7ccdb33f0adbb2c12f5b18940);
+            
+        
+
+        circle_marker_18ebe5e0986a7a0c90fce73c9c7355db.bindPopup(popup_97a4f4080e19757a09fbbebc5306721e)
+        ;
+
+        
+    
+    
+            var circle_marker_afdc9c4b6a7d1b5cd3b41247f269dd78 = L.circleMarker(
+                [24.8138, 120.9675],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.516, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_e2ce05028bae96b0171eb21401ad07f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc40d7324854a5fc19fa18026d6a0b0a = $(`<div id="html_bc40d7324854a5fc19fa18026d6a0b0a" style="width: 100.0%; height: 100.0%;"><b>新竹市</b><br>遊蕩犬估計數: 516<br>每百人遊蕩犬數: 0.11</div>`)[0];
+                popup_e2ce05028bae96b0171eb21401ad07f5.setContent(html_bc40d7324854a5fc19fa18026d6a0b0a);
+            
+        
+
+        circle_marker_afdc9c4b6a7d1b5cd3b41247f269dd78.bindPopup(popup_e2ce05028bae96b0171eb21401ad07f5)
+        ;
+
+        
+    
+    
+            var circle_marker_f3a82c6cb3c95d7da86ac2275cadc0cf = L.circleMarker(
+                [23.4754, 120.4473],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.906, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_e10d520801172cb44c008067697a96e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d238c9cb6312c8d3fe8675da11ce885 = $(`<div id="html_3d238c9cb6312c8d3fe8675da11ce885" style="width: 100.0%; height: 100.0%;"><b>嘉義市</b><br>遊蕩犬估計數: 906<br>每百人遊蕩犬數: 0.34</div>`)[0];
+                popup_e10d520801172cb44c008067697a96e8.setContent(html_3d238c9cb6312c8d3fe8675da11ce885);
+            
+        
+
+        circle_marker_f3a82c6cb3c95d7da86ac2275cadc0cf.bindPopup(popup_e10d520801172cb44c008067697a96e8)
+        ;
+
+        
+    
+    
+            var circle_marker_a43a17076f51880d894908916566b541 = L.circleMarker(
+                [24.4496, 118.3756],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.167, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_69c732980e54aac129e9fcfb7fd33c7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0dbfb0de8b33b33db179c6ddf30ea1aa = $(`<div id="html_0dbfb0de8b33b33db179c6ddf30ea1aa" style="width: 100.0%; height: 100.0%;"><b>金門縣</b><br>遊蕩犬估計數: 167<br>每百人遊蕩犬數: 0.12</div>`)[0];
+                popup_69c732980e54aac129e9fcfb7fd33c7c.setContent(html_0dbfb0de8b33b33db179c6ddf30ea1aa);
+            
+        
+
+        circle_marker_a43a17076f51880d894908916566b541.bindPopup(popup_69c732980e54aac129e9fcfb7fd33c7c)
+        ;
+
+        
+    
+    
+            var circle_marker_9cd0bb3c13a4a55e904d39809498384e = L.circleMarker(
+                [26.1512, 119.9391],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.026, "stroke": true, "weight": 3}
+            ).addTo(map_6c12cb63d127bb98374a0ddac297ba02);
+        
+    
+        var popup_5da273cd91209eba6338fef670147106 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67a81ca520976be105bd1522590f88d1 = $(`<div id="html_67a81ca520976be105bd1522590f88d1" style="width: 100.0%; height: 100.0%;"><b>連江縣</b><br>遊蕩犬估計數: 26<br>每百人遊蕩犬數: 0.19</div>`)[0];
+                popup_5da273cd91209eba6338fef670147106.setContent(html_67a81ca520976be105bd1522590f88d1);
+            
+        
+
+        circle_marker_9cd0bb3c13a4a55e904d39809498384e.bindPopup(popup_5da273cd91209eba6338fef670147106)
+        ;
+
+        
+    
+</script>
+</html>
